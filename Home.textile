@@ -1,1 +1,2 @@
 !http://nebuchadnezzar.interinter.net/test.png!
+Code128 B
