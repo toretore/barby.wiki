@@ -1,0 +1,1 @@
+* [has_barcode](https://github.com/dpickett/has_barcode) - a small wrapper for attaching barcodes to domain objects.
