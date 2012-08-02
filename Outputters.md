@@ -12,7 +12,7 @@ This is a list of outputters included with Barby.
 
 
 
-Definitions and common options:
+Definitions and common options:
 
 * **xdim**: The [X dimension](http://whatis.techtarget.com/definition/X-dimension) is the width of the narrowest bar in a barcode. Thicker bars are multiples of the xdim.
 * **ydim**: This is the same as xdim, but for the height of the blocks in a 2D barcode.
