@@ -36,7 +36,7 @@ Options:
 All sizes in pixels.
 
 * **xdim**: (default: 1)
-* **ydim**: (default: same as *xdim*)
+* **ydim**: (default: same as `xdim`)
 * **height**: (default: 100)
 * **margin**: (default: 10)
 
@@ -57,10 +57,10 @@ Options:
 
 All values in PDF points.
 
-* **x**: The starting X position (left) where the barcode will be drawn. (default: same as *margin*)
-* **y**: The starting Y position (bottom) of the barcode to be drawn. (default: same as *margin*)
+* **x**: The starting X position (left) where the barcode will be drawn. (default: same as `margin`)
+* **y**: The starting Y position (bottom) of the barcode to be drawn. (default: same as `margin`)
 * **xdim**: (default: 1)
-* **ydim**: (default: same as *xdim*)
+* **ydim**: (default: same as `xdim`)
 * **height**: (default: 50)
 * **margin**: (default: 0)
 * **document**: (`to_pdf` only) Passed to `Prawn::Document.new`.
@@ -80,8 +80,8 @@ Options:
 
 All values in PDF points.
 
-* **x**: The starting X position (left) where the barcode will be drawn. (default: same as *margin*)
-* **y**: The starting Y position (bottom) of the barcode to be drawn. (default: same as *margin*)
+* **x**: The starting X position (left) where the barcode will be drawn. (default: same as `margin`)
+* **y**: The starting Y position (bottom) of the barcode to be drawn. (default: same as `margin`)
 * **xdim**: Also used as ydim. (default: 1)
 
 
@@ -103,7 +103,7 @@ Options:
 All sizes in pixels.
 
 * **xdim**: (default: 1)
-* **ydim**: (default: same as *xdim*)
+* **ydim**: (default: same as `xdim`)
 * **height**: (default: 100)
 * **margin**: (default: 10)
 
