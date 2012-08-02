@@ -16,7 +16,7 @@ Definitions and common options:
 
 * **xdim**: The [X dimension](http://whatis.techtarget.com/definition/X-dimension) is the width of the narrowest bar in a barcode. Thicker bars are multiples of the xdim.
 * **ydim**: This is the same as xdim, but for the height of the blocks in a 2D barcode.
-* **height**: The height of the bars. (1D only, 2D uses *ydim*)
+* **height**: The height of the bars. (1D only, 2D uses `ydim`)
 * **margin**: The width of the [quiet zone](http://whatis.techtarget.com/definition/quiet-zone) around the barcode.
 
 
