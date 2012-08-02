@@ -1,18 +1,19 @@
-This is a list of outputters included with Barby.
+This is a list of outputters included with Barby. Note that none of these are requires by default, you'll have to require the ones you need.
 
 
 
+* [Definitions and commoon options](#defs)
 * [PNG](#png)
 * [Prawn](#prawn)
 * [PDFWriter](#pdfwriter)
 * [RMagick](#rmagick)
 * [Cairo](#cairo)
 * [HTML](#html)
-* [Why no width option?](#width)
+* [Why is there no width option?](#width)
 
 
 
-Definitions and common options:
+### <a href="#defs" name="defs">Definitions and common options</a>
 
 * **xdim**: The [X dimension](http://whatis.techtarget.com/definition/X-dimension) is the width of the narrowest bar in a barcode. Thicker bars are multiples of the xdim.
 * **ydim**: This is the same as xdim, but for the height of the blocks in a 2D barcode.
