@@ -1,4 +1,4 @@
-This is a list of outputters included with Barby. Note that none of these are requires by default, you'll have to require the ones you need.
+This is a list of outputters included with Barby. Note that none of these are required by default, you'll have to require the ones you need.
 
 
 
