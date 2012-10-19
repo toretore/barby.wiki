@@ -49,10 +49,7 @@ All sizes in pixels.
 
     require 'barby/outputter/prawn_outputter'
     outputter = Barby::PrawnOutputter.new(barcode)
-    outputter.annotate_pdf(prawn_document)
-    outputter.to_pdf #Creates a new `Prawn::Document` and annotates it
-    barcode.annotate_pdf(doc)
-    barcode.to_pdf
+    doc       = outputter.to_pdf(options)  #Creates a new `Prawn::Document` and annotates it
 
 Options:
 
