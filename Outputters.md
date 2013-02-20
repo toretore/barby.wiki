@@ -2,7 +2,7 @@ This is a list of outputters included with Barby. Note that none of these are re
 
 
 
-* [Definitions and commoon options](#defs)
+* [Definitions and common options](#defs)
 * [PNG](#png)
 * [Prawn](#prawn)
 * [PDFWriter](#pdfwriter)
