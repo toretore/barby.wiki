@@ -70,7 +70,7 @@ All values in PDF points.
 <http://rdoc.info/github/toretore/barby/Barby/PdfwriterOutputter>
 
     require 'barby/outputter/pdfwriter_outputter'
-    outputter = Barby::PdfwriterOutputter.new(barcode)
+    outputter = Barby::PDFWriterOutputter.new(barcode)
     outputter.annotate_pdf(prawn_document)
     barcode.annotate_pdf(doc)
 
