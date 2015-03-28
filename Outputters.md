@@ -1,5 +1,5 @@
 This is a list of outputters included with Barby. Note that none of these are required by default, you'll have to require the ones you need.
-
+<img src = http://sharmabibek.com.np/images/gallery/03-l.jpg>
 
 
 * [Definitions and common options](#defs)
