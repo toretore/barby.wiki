@@ -6,6 +6,7 @@ This is a list of barcode symbologies supported by Barby. The list shows the nam
   * **Interleaved**: code_25_interleaved
   * **IATA**: code_25_iata
 * **Code 39** code_39
+  * **Extended**: code_39
 * **Code 93**: code_93
 * **Code 128**: code_128
   * **GS1 128**: gs1_128
