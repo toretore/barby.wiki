@@ -143,6 +143,11 @@ Renders the barcode to an HTML table where each cell is given an "on" or "off" c
     outputter.to_html
     barcode.to_html
 
+If you're using Barby in a Ruby on Rails view, you may have to add the following:
+
+    outputter.to_html.html_safe
+    barcode.to_html.html_safe
+
 Options:
 
 * **class_name**: A class name to be given to the table in addition to "barby-barcode".
