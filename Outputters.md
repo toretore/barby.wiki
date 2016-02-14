@@ -28,9 +28,9 @@ This is a list of outputters included with Barby. Note that none of these are re
 
     require 'barby/outputter/png_outputter'
     blob = Barby::PngOutputter.new(barcode).to_png #Raw PNG data
-    File.open('barcode.png', 'w'){|f| f.write blob }
+    File.open('barcode.png', 'wb'){|f| f.write blob }
     #Convenience method
-    File.open('barcode2.png', 'w'){|f| f.write barcode.to_png }
+    File.open('barcode2.png', 'wb'){|f| f.write barcode.to_png }
 
 Options:
 
