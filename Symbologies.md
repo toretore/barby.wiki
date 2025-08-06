@@ -16,6 +16,6 @@ This is a list of barcode symbologies supported by Barby. The list shows the nam
 * **EAN-8**: ean_8
 * **UPC/EAN supplemental, 2 & 5 digits**: upc_supplemental
 
-* **QR Code**: qr_code (requires [rqrcode](http://whomwah.github.com/rqrcode/) - `gem install rqrcode`)
+* **QR Code**: qr_code (requires [rqrcode](https://github.com/whomwah/rqrcode) - `gem install rqrcode`)
 * **DataMatrix (Semacode)**: data_matrix - (requires semacode - `gem install semacode` or `gem install semacode-ruby19`)
 * **PDF417**: pdf_417 (requires JRuby)
